@@ -1,59 +1,60 @@
-const services = [
+
+const learningAreas = [
   {
     number: "01",
-    title: "AFC Consultancy",
+    title: "AFC Learning Resources",
     description:
-      "Technical advisory, system requirements, design reviews, specifications and AFC project consultancy.",
-    tags: ["Technical Advisory", "System Review"],
+      "Understand Automatic Fare Collection fundamentals, system architecture, components and operational concepts.",
+    tags: ["AFC Basics", "Fundamentals"],
   },
   {
     number: "02",
-    title: "System Integration",
+    title: "Technical Guides & Tutorials",
     description:
-      "AFC system integration, interface coordination, multi-vendor management and subsystem integration.",
-    tags: ["Integration", "Interfaces"],
+      "Learn how AFC equipment, software, interfaces and technologies work through practical explanations and tutorials.",
+    tags: ["Guides", "Tutorials"],
   },
   {
     number: "03",
-    title: "Testing & Commissioning",
+    title: "Industry Knowledge Sharing",
     description:
-      "FAT, SAT, IAT, UAT, integrated testing, trial operations and commissioning support.",
-    tags: ["FAT", "SAT", "IAT", "UAT"],
+      "Learn from the practical experiences, technical insights and professional knowledge shared by the global AFC community.",
+    tags: ["Experience", "Knowledge"],
   },
   {
     number: "04",
-    title: "Operations & Maintenance",
+    title: "Standards & Specifications",
     description:
-      "Operational readiness, maintenance planning, system audits, reliability improvement and O&M support.",
-    tags: ["O&M", "Reliability"],
+      "Explore AFC-related standards, technical specifications, protocols, interoperability and industry requirements.",
+    tags: ["Standards", "Protocols"],
   },
   {
     number: "05",
-    title: "Project Management",
+    title: "Case Studies & Project Insights",
     description:
-      "Technical supervision, project coordination, progress reviews, delivery monitoring and implementation support.",
-    tags: ["Coordination", "Supervision"],
+      "Understand real-world AFC implementations, project challenges, integration approaches and lessons learned.",
+    tags: ["Case Studies", "Projects"],
   },
   {
     number: "06",
-    title: "Training & Knowledge",
+    title: "Professional Development",
     description:
-      "AFC technical training, workshops, knowledge-sharing sessions and professional development.",
-    tags: ["Training", "Workshops"],
+      "Expand technical knowledge through learning sessions, webinars, discussions and professional development content.",
+    tags: ["Learning", "Webinars"],
   },
   {
     number: "07",
-    title: "Ticketing & Payment Consultancy",
+    title: "AFC System Understanding",
     description:
-      "NCMC, EMV, QR ticketing, mobile ticketing, fare media and digital payment integration advisory.",
-    tags: ["NCMC", "EMV", "QR"],
+      "Explore AG, TVM, TOM, CCU, SCU, validators, networking, fare media and complete AFC system operations.",
+    tags: ["Equipment", "Systems"],
   },
   {
     number: "08",
-    title: "Technical Documentation & Audits",
+    title: "Research & Technical Articles",
     description:
-      "Technical document reviews, compliance assessments, test procedures, system audits and project evaluations.",
-    tags: ["Documentation", "Audits"],
+      "Read and share technical articles, research papers, technology comparisons and industry observations.",
+    tags: ["Research", "Articles"],
   },
 ];
 
@@ -91,7 +92,7 @@ export default function ServicesPage() {
             letterSpacing: "3px",
             fontSize: "13px"
           }}>
-            AFC HUB · PROFESSIONAL SERVICES
+            AFC HUB · LEARNING & RESOURCES
           </p>
 
           <h1 style={{
@@ -100,7 +101,7 @@ export default function ServicesPage() {
             maxWidth: "800px",
             margin: "20px 0"
           }}>
-            Expertise That Moves AFC Forward.
+            Learn. Share. Grow Together.
           </h1>
 
           <p style={{
@@ -109,9 +110,10 @@ export default function ServicesPage() {
             lineHeight: 1.8,
             maxWidth: "730px"
           }}>
-            Connect with experienced AFC professionals, independent
-            consultants and specialist organisations for technical
-            advisory, project support and system implementation.
+            A knowledge-sharing and learning space for everyone
+            interested in Automatic Fare Collection. Explore
+            technical resources, learn from industry experience
+            and expand your AFC knowledge.
           </p>
 
           <div style={{
@@ -120,7 +122,7 @@ export default function ServicesPage() {
             gap: "14px",
             marginTop: "30px"
           }}>
-            <a href="/community" style={{
+            <a href="/knowledge" style={{
               background: "#4dd1c2",
               color: "#073b46",
               padding: "14px 23px",
@@ -128,17 +130,17 @@ export default function ServicesPage() {
               textDecoration: "none",
               fontWeight: "bold"
             }}>
-              Connect with Professionals →
+              Explore Knowledge →
             </a>
 
-            <a href="/knowledge" style={{
+            <a href="/community" style={{
               border: "1px solid #8bb9bd",
               color: "white",
               padding: "14px 23px",
               borderRadius: "8px",
               textDecoration: "none"
             }}>
-              Explore AFC Knowledge
+              Join the Community
             </a>
           </div>
         </section>
@@ -150,11 +152,11 @@ export default function ServicesPage() {
             letterSpacing: "2px",
             fontSize: "12px"
           }}>
-            OUR SERVICE AREAS
+            LEARNING CATEGORIES
           </p>
 
           <h2 style={{ fontSize: "32px", marginBottom: "12px" }}>
-            Professional AFC Services
+            Explore. Understand. Learn.
           </h2>
 
           <p style={{
@@ -162,9 +164,9 @@ export default function ServicesPage() {
             lineHeight: 1.8,
             maxWidth: "760px"
           }}>
-            Support for metro rail, railway, bus transport and
-            integrated mobility projects across the complete
-            AFC system lifecycle.
+            Discover learning materials and technical knowledge
+            covering different aspects of Automatic Fare Collection
+            and intelligent transport systems.
           </p>
 
           <div style={{
@@ -173,8 +175,8 @@ export default function ServicesPage() {
             gap: "20px",
             marginTop: "30px"
           }}>
-            {services.map((service) => (
-              <article key={service.number} style={{
+            {learningAreas.map((area) => (
+              <article key={area.number} style={{
                 background: "white",
                 border: "1px solid #e0eaea",
                 borderRadius: "14px",
@@ -186,14 +188,14 @@ export default function ServicesPage() {
                   fontWeight: "bold",
                   fontSize: "13px"
                 }}>
-                  {service.number} / SERVICE
+                  {area.number} / LEARNING
                 </p>
 
                 <h3 style={{
                   fontSize: "21px",
                   margin: "15px 0 10px"
                 }}>
-                  {service.title}
+                  {area.title}
                 </h3>
 
                 <p style={{
@@ -201,7 +203,7 @@ export default function ServicesPage() {
                   fontSize: "14px",
                   lineHeight: 1.8
                 }}>
-                  {service.description}
+                  {area.description}
                 </p>
 
                 <div style={{
@@ -210,7 +212,7 @@ export default function ServicesPage() {
                   gap: "8px",
                   marginTop: "18px"
                 }}>
-                  {service.tags.map((tag) => (
+                  {area.tags.map((tag) => (
                     <span key={tag} style={{
                       background: "#e9f7f5",
                       color: "#087e77",
@@ -241,11 +243,11 @@ export default function ServicesPage() {
             letterSpacing: "2px",
             fontSize: "12px"
           }}>
-            FOR AFC PROFESSIONALS & CONSULTANTS
+            KNOWLEDGE BELONGS TO EVERYONE
           </p>
 
           <h2 style={{ fontSize: "30px" }}>
-            Share Your Expertise. Build Professional Connections.
+            Have Knowledge or Experience to Share?
           </h2>
 
           <p style={{
@@ -253,10 +255,10 @@ export default function ServicesPage() {
             lineHeight: 1.8,
             maxWidth: "780px"
           }}>
-            Independent experts, consultants and specialist
-            organisations can introduce their experience,
-            technical capabilities and professional service
-            offerings to the global AFC industry.
+            AFC professionals, engineers, operators, students,
+            researchers, vendors and manufacturers are welcome
+            to contribute technical knowledge, tutorials,
+            articles and practical experiences.
           </p>
 
           <div style={{
@@ -266,7 +268,7 @@ export default function ServicesPage() {
             marginTop: "22px"
           }}>
             <strong style={{ color: "#087e77" }}>
-              Professional registration and service listing — Coming Soon
+              Learning resources and knowledge contributions
             </strong>
             <p style={{
               color: "#647a80",
@@ -274,8 +276,8 @@ export default function ServicesPage() {
               lineHeight: 1.7,
               marginBottom: 0
             }}>
-              A dedicated registration and service enquiry facility
-              will be introduced in a future development phase.
+              Dedicated facilities for publishing and discovering
+              learning content will be developed in future phases.
             </p>
           </div>
         </section>
