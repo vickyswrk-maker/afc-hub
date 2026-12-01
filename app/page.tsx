@@ -61,11 +61,14 @@ export default function Home() {
         </a>
 
         <nav className="navlinks">
-          <a href="#about">About</a>
-          <a href="#explore">Explore</a>
-          <a href="#community">Community</a>
-          <a href="#services">Services</a>
-        </nav>
+  <a href="/">Home</a>
+  <a href="/knowledge">Knowledge</a>
+  <a href="#explore">Innovation</a>
+  <a href="#explore">Products</a>
+  <a href="#community">Community</a>
+  <a href="#services">Services</a>
+  <a href="#about">About</a>
+</nav>
 
         <div className="nav-actions">
           <a className="login" href="#community">Sign in</a>
