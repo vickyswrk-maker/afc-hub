@@ -94,7 +94,7 @@ export default function JoinPage() {
           with the AFC industry.
         </p>
 
-        <form onSubmit={(event) => event.preventDefault()}>
+        <form>
 
           <label style={labelStyle}>Full Name *</label>
           <input required type="text" placeholder="Enter your full name" style={inputStyle} />
