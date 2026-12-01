@@ -60,15 +60,17 @@ export default function Home() {
           <span>AFC <strong>HUB</strong><small>THE GLOBAL AFC COMMUNITY</small></span>
         </a>
 
-        <nav className="navlinks">
+      
+<nav className="navlinks">
   <a href="/">Home</a>
   <a href="/knowledge">Knowledge</a>
-  <a href="#explore">Innovation</a>
-  <a href="#explore">Products</a>
-  <a href="#community">Community</a>
-  <a href="#services">Services</a>
-  <a href="#about">About</a>
+  <a href="/innovation">Innovation</a>
+  <a href="/products">Products</a>
+  <a href="/community">Community</a>
+  <a href="/services">Services</a>
+  <a href="/about">About</a>
 </nav>
+
 
         <div className="nav-actions">
           <a className="login" href="#community">Sign in</a>
